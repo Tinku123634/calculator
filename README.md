@@ -218,8 +218,7 @@ footer { background: #7b1e1e; color: #fff8ec; text-align: center; padding: 14px;
 # OUTPUT:
 
 
-![alt text](<../Screenshot 2026-12-08 082955.png>)
-
+![alt text](<Screenshot 2026-12-08 082955.png>)
 
 
 # RESULT:
